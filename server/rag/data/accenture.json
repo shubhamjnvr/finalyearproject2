@@ -1,0 +1,71 @@
+{
+  "company": "Accenture",
+  "fullName": "Accenture plc",
+  "overview": "Accenture is a global professional services company specializing in IT services, consulting, and strategy. Headquartered in Dublin, Ireland, it has a massive presence in India. Accenture offers multiple roles for freshers.",
+  "recruitmentProcess": [
+    {
+      "round": 1,
+      "name": "Cognitive & Technical Assessment",
+      "description": "Online test with sections: English Ability (20 questions), Critical Reasoning (20 questions), Abstract Reasoning (15 questions), and Common Applications/Technical Questions. Duration: 90 minutes.",
+      "tips": "Abstract reasoning is unique. Practice pattern recognition and visual puzzles. Technical section covers basic CS concepts."
+    },
+    {
+      "round": 2,
+      "name": "Coding Assessment",
+      "description": "2 coding problems in 45 minutes. Languages: C, C++, Java, Python. Difficulty: Easy to Medium.",
+      "tips": "Focus on basic implementation problems. Array and string manipulation are common. Optimize for time."
+    },
+    {
+      "round": 3,
+      "name": "Communication Assessment",
+      "description": "Tests spoken English, sentence construction, and clarity. Includes a 1-minute self-introduction video.",
+      "tips": "Practice speaking clearly. Record yourself and review. Focus on pronunciation and fluency."
+    },
+    {
+      "round": 4,
+      "name": "Interview (HR + Technical)",
+      "description": "Combined 30-40 minute interview. Mix of technical basics and HR questions.",
+      "tips": "Be confident. Accenture values diversity and innovation. Know about their 'Let There Be Change' motto."
+    }
+  ],
+  "eligibility": {
+    "cgpa": "6.5 (65% aggregate)",
+    "backlogsAllowed": false,
+    "branches": ["CSE", "IT", "ECE", "EEE", "MECH", "CIVIL"],
+    "gap": "Maximum 1 year gap"
+  },
+  "salaryPackage": {
+    "ase": { "ctc": "4.5 LPA", "role": "Associate Software Engineer" },
+    "advancedASE": { "ctc": "7 LPA", "role": "Advanced ASE" },
+    "analyst": { "ctc": "12+ LPA", "role": "Analyst (MAANG-level)" }
+  },
+  "mostAskedTopics": {
+    "aptitude": ["Abstract Reasoning", "Verbal Ability", "Critical Thinking", "Data Interpretation", "Sentence Correction"],
+    "coding": ["Array Manipulation", "String Processing", "Mathematical Problems", "Basic Algorithms"],
+    "technical": ["Cloud Computing basics", "Agile methodology", "OOPS", "DBMS basics", "Web development concepts"]
+  },
+  "commonHRQuestions": [
+    "Tell me about yourself",
+    "Why Accenture?",
+    "What do you know about Accenture?",
+    "Are you comfortable with rotational shifts?",
+    "What is your biggest achievement?",
+    "How do you handle conflicts in a team?"
+  ],
+  "interviewExperiences": [
+    {
+      "title": "Accenture ASE Interview 2024",
+      "content": "Online assessment was comprehensive. Abstract reasoning was challenging. Coding had 2 easy problems. Communication assessment required a video introduction. Interview was mostly HR-focused with a few technical questions about OOPS.",
+      "result": "Selected",
+      "year": 2024
+    }
+  ],
+  "preparationTips": [
+    "Practice abstract reasoning patterns",
+    "Prepare a polished self-introduction video",
+    "Know Accenture's global CEO and India head",
+    "Understand cloud computing and digital transformation basics",
+    "Practice speaking fluently in English",
+    "Learn about Accenture's 'New Applied Now' strategy"
+  ]
+}

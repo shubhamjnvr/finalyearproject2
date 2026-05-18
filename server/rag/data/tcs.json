@@ -1,0 +1,80 @@
+{
+  "company": "TCS",
+  "fullName": "Tata Consultancy Services",
+  "overview": "TCS is India's largest IT services company and a part of the Tata Group. It provides IT services, consulting, and business solutions. TCS is known for its strong training program and global presence across 46 countries.",
+  "recruitmentProcess": [
+    {
+      "round": 1,
+      "name": "TCS NQT (National Qualifier Test)",
+      "description": "Online aptitude test covering Numerical Ability, Verbal Ability, Reasoning Ability, and Programming Logic. Duration: 120 minutes. The NQT score is valid for 2 years.",
+      "tips": "Practice quantitative aptitude daily. Focus on time and work, percentages, profit & loss. For verbal, practice reading comprehension and grammar."
+    },
+    {
+      "round": 2,
+      "name": "Coding Round",
+      "description": "1-2 coding questions to be solved in C/C++/Java/Python. Difficulty ranges from easy to medium. Topics include arrays, strings, sorting, searching, and basic dynamic programming.",
+      "tips": "Focus on string manipulation, array problems, and basic DP. Practice on coding platforms regularly."
+    },
+    {
+      "round": 3,
+      "name": "Technical Interview",
+      "description": "30-45 minute interview covering CS fundamentals: DBMS, OOPS, OS, CN, and your project. Questions are based on your resume and core subjects.",
+      "tips": "Be thorough with DBMS queries, OOPS concepts, OS process management, and your projects. Know SQL well."
+    },
+    {
+      "round": 4,
+      "name": "Managerial/HR Interview",
+      "description": "15-20 minute interview focusing on behavioral questions, company knowledge, and situational responses.",
+      "tips": "Research TCS values, recent news, and be prepared for 'Tell me about yourself' and 'Why TCS?'"
+    }
+  ],
+  "eligibility": {
+    "cgpa": "6.0 (60% aggregate)",
+    "backlogsAllowed": false,
+    "branches": ["CSE", "IT", "ECE", "EEE", "MECH", "CIVIL"],
+    "gap": "Maximum 1 year gap allowed in education"
+  },
+  "salaryPackage": {
+    "ninja": { "ctc": "3.36 LPA", "role": "System Engineer" },
+    "digital": { "ctc": "7 LPA", "role": "Digital Engineer" },
+    "prime": { "ctc": "9 LPA", "role": "Assistant System Engineer - Prime" }
+  },
+  "mostAskedTopics": {
+    "aptitude": ["Time and Work", "Percentages", "Profit and Loss", "Number Series", "Probability", "Permutations and Combinations", "Data Interpretation"],
+    "coding": ["String Manipulation", "Array Operations", "Sorting Algorithms", "Pattern Printing", "Basic DP", "Matrix Operations"],
+    "technical": ["DBMS - SQL Queries, Normalization, ACID properties", "OOPS - Polymorphism, Inheritance, Encapsulation", "OS - Process scheduling, Deadlocks, Memory management", "CN - OSI Model, TCP/IP, HTTP", "Data Structures - Arrays, Linked Lists, Stacks, Queues"]
+  },
+  "commonHRQuestions": [
+    "Tell me about yourself",
+    "Why do you want to join TCS?",
+    "Are you comfortable with relocation?",
+    "What do you know about TCS?",
+    "Where do you see yourself in 5 years?",
+    "Are you comfortable with any technology?",
+    "What are your strengths and weaknesses?",
+    "Tell me about your final year project"
+  ],
+  "interviewExperiences": [
+    {
+      "title": "TCS Digital Interview Experience 2024",
+      "content": "The NQT was moderate difficulty. Coding round had 2 questions - one on string reversal with conditions and another on array manipulation. Technical round focused heavily on DBMS and OOPS. HR was straightforward with basic questions about relocation and family background.",
+      "result": "Selected",
+      "year": 2024
+    },
+    {
+      "title": "TCS Ninja Interview Experience 2024",
+      "content": "NQT aptitude section was time-consuming but doable with practice. No separate coding round for Ninja. Technical interview covered basic SQL queries, normalization, and OOPS concepts. They asked about my projects in detail. HR round was relaxed.",
+      "result": "Selected",
+      "year": 2024
+    }
+  ],
+  "preparationTips": [
+    "Start with TCS NQT syllabus and practice previous papers",
+    "Learn SQL thoroughly - JOINs, Subqueries, Group By, Having",
+    "Practice OOPS concepts with real examples",
+    "Prepare a strong introduction",
+    "Know your resume inside out",
+    "Practice coding on platforms like LeetCode and HackerRank",
+    "Study TCS's recent projects and acquisitions"
+  ]
+}

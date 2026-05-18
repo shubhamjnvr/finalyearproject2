@@ -1,0 +1,67 @@
+{
+  "company": "Cognizant",
+  "fullName": "Cognizant Technology Solutions",
+  "overview": "Cognizant is a multinational IT services and consulting company headquartered in Teaneck, New Jersey. It is one of the top IT employers in India with strong campus recruitment. Cognizant uses the GenC program for freshers.",
+  "recruitmentProcess": [
+    {
+      "round": 1,
+      "name": "Online Assessment (GenC)",
+      "description": "Aptitude test covering Quantitative Aptitude, Logical Reasoning, Verbal Ability, and Automata (Coding). Duration: 120 minutes. Sectional cutoffs apply.",
+      "tips": "Time management is crucial. Complete easier sections first. Automata section has 2 coding problems."
+    },
+    {
+      "round": 2,
+      "name": "Technical Interview",
+      "description": "30-40 minute interview covering programming fundamentals, DBMS, data structures, and project discussion.",
+      "tips": "Be prepared for coding on paper. SQL queries are almost always asked. Know your project architecture."
+    },
+    {
+      "round": 3,
+      "name": "HR Interview",
+      "description": "15-20 minute interview with behavioral and situational questions.",
+      "tips": "Know about Cognizant's recent developments. Be clear about your career aspirations."
+    }
+  ],
+  "eligibility": {
+    "cgpa": "6.0 (60% aggregate)",
+    "backlogsAllowed": false,
+    "branches": ["CSE", "IT", "ECE", "EEE"],
+    "gap": "No active backlogs"
+  },
+  "salaryPackage": {
+    "genc": { "ctc": "4 LPA", "role": "Programmer Analyst Trainee" },
+    "gencNext": { "ctc": "6.75 LPA", "role": "GenC Next" },
+    "gencElevate": { "ctc": "9 LPA", "role": "GenC Elevate" }
+  },
+  "mostAskedTopics": {
+    "aptitude": ["Probability", "Time Speed Distance", "Percentages", "Blood Relations", "Seating Arrangement", "Coding-Decoding"],
+    "coding": ["Array Operations", "String Reversal", "Fibonacci Series", "Palindrome Check", "Sorting", "Searching"],
+    "technical": ["DBMS - Joins, Normalization, Transactions", "OOPS - All pillars with examples", "Java/Python basics", "Data Structures - Linked List, Stack, Queue"]
+  },
+  "commonHRQuestions": [
+    "Tell me about yourself",
+    "Why Cognizant?",
+    "What is Cognizant's tagline?",
+    "Are you willing to relocate?",
+    "What are your career goals?",
+    "Tell me about a team project",
+    "How do you handle work pressure?"
+  ],
+  "interviewExperiences": [
+    {
+      "title": "Cognizant GenC Interview 2024",
+      "content": "Online test was moderately difficult. Automata had 2 coding problems - one easy, one medium. Aptitude section had sectional cutoffs. Technical interview focused on DBMS and one coding problem on paper. HR was standard.",
+      "result": "Selected",
+      "year": 2024
+    }
+  ],
+  "preparationTips": [
+    "Focus on Cognizant's Automata coding platform format",
+    "Practice DBMS concepts thoroughly",
+    "Learn about GenC, GenC Next, and GenC Elevate programs",
+    "Know Cognizant's tagline: 'Intuition Engineered'",
+    "Current CEO: Ravi Kumar S",
+    "Practice medium difficulty coding problems",
+    "Be strong in at least one programming language"
+  ]
+}

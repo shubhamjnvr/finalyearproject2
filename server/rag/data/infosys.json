@@ -1,0 +1,75 @@
+{
+  "company": "Infosys",
+  "fullName": "Infosys Limited",
+  "overview": "Infosys is a global leader in next-generation digital services and consulting. Founded in 1981 in Pune, it is headquartered in Bangalore. Infosys is known for its InfyTQ platform and strong campus recruitment program.",
+  "recruitmentProcess": [
+    {
+      "round": 1,
+      "name": "Online Assessment",
+      "description": "3 sections: Reasoning Ability (15 questions, 25 min), Mathematical Ability (15 questions, 35 min), and Verbal Ability (20 questions, 20 min). Total 80 minutes.",
+      "tips": "Focus on speed and accuracy. Practice puzzles and logical reasoning. Verbal section has sentence correction and reading comprehension."
+    },
+    {
+      "round": 2,
+      "name": "Coding Round",
+      "description": "2-3 coding questions in 60-80 minutes. Languages: C, C++, Java, Python. Difficulty: Easy to Medium. Topics: Arrays, Strings, Basic algorithms.",
+      "tips": "Practice array and string problems. Know sorting and searching algorithms. Focus on edge cases."
+    },
+    {
+      "round": 3,
+      "name": "Technical Interview",
+      "description": "40-50 minute interview covering CS fundamentals, projects, and problem-solving. May include pseudo-code writing.",
+      "tips": "Be strong in DBMS, OOPS, and data structures. Explain your projects clearly with architecture."
+    },
+    {
+      "round": 4,
+      "name": "HR Interview",
+      "description": "15-20 minute interview. Standard behavioral questions plus Infosys-specific questions.",
+      "tips": "Know Infosys founders, CEO, recent initiatives like Infosys Springboard. Show enthusiasm for learning."
+    }
+  ],
+  "eligibility": {
+    "cgpa": "6.0 (60% aggregate)",
+    "backlogsAllowed": false,
+    "branches": ["CSE", "IT", "ECE", "EEE", "MECH"],
+    "gap": "No gap year allowed"
+  },
+  "salaryPackage": {
+    "systemEngineer": { "ctc": "3.6 LPA", "role": "System Engineer" },
+    "digitalSpecialist": { "ctc": "5 LPA", "role": "Digital Specialist Engineer" },
+    "powerProgrammer": { "ctc": "8 LPA", "role": "Power Programmer" },
+    "sde": { "ctc": "12+ LPA", "role": "SDE (InfyTQ Top Performers)" }
+  },
+  "mostAskedTopics": {
+    "aptitude": ["Puzzles", "Syllogisms", "Blood Relations", "Coding-Decoding", "Data Sufficiency", "Probability", "Percentages"],
+    "coding": ["Array Manipulation", "String Processing", "Number Theory", "Pattern Matching", "Recursion", "Searching"],
+    "technical": ["OOPS concepts with examples", "DBMS - ER diagrams, Normalization", "OS - Scheduling, Virtual Memory", "Java/Python fundamentals", "Data Structures - Trees, Graphs basics"]
+  },
+  "commonHRQuestions": [
+    "Tell me about yourself",
+    "What do you know about Infosys?",
+    "Who is the CEO of Infosys?",
+    "Why Infosys over other companies?",
+    "Are you ready to relocate?",
+    "What is your dream job?",
+    "How do you handle failures?",
+    "Tell me about a time you showed leadership"
+  ],
+  "interviewExperiences": [
+    {
+      "title": "Infosys SP Role Interview 2024",
+      "content": "Online test had 3 sections. Reasoning was tricky with puzzle-based questions. Coding round had 2 easy-medium problems on string manipulation. Technical interview was thorough - they asked about OOPS, DBMS normalization, and my project architecture. HR asked about Infosys culture and relocation.",
+      "result": "Selected",
+      "year": 2024
+    }
+  ],
+  "preparationTips": [
+    "Register on InfyTQ platform for official practice",
+    "Focus on logical reasoning and puzzles",
+    "Practice medium-level coding problems",
+    "Know Infosys founders: Narayana Murthy and team",
+    "Current CEO: Salil Parekh",
+    "Study Infosys Springboard initiative",
+    "Prepare OOPS with code examples"
+  ]
+}

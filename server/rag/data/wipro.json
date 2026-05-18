@@ -1,0 +1,64 @@
+{
+  "company": "Wipro",
+  "fullName": "Wipro Limited",
+  "overview": "Wipro is a leading global IT, consulting, and business process services company. Founded by Azim Premji, it is headquartered in Bangalore. Wipro uses the AMCAT-based elite exam for campus recruitment.",
+  "recruitmentProcess": [
+    {
+      "round": 1,
+      "name": "Wipro NLTH (National Level Talent Hunt)",
+      "description": "Online test with 3 sections: Aptitude (Quantitative, Logical, Verbal), Written Communication (Essay), and Coding (1-2 problems). Total duration: 100-120 minutes.",
+      "tips": "Essay writing is unique to Wipro. Practice writing 200-300 word essays on general topics. Aptitude is moderate difficulty."
+    },
+    {
+      "round": 2,
+      "name": "Technical Interview",
+      "description": "30-45 minute interview covering programming, DBMS, OS, and projects. May ask to write code on paper.",
+      "tips": "Focus on basic programming in C/Java, SQL queries, and OS concepts. Know your projects well."
+    },
+    {
+      "round": 3,
+      "name": "HR Interview",
+      "description": "15-20 minutes. Standard questions about yourself, career goals, and company knowledge.",
+      "tips": "Know about Wipro's PRID values: Purity of Intention, Relentless Innovation, Integrity, and Drive."
+    }
+  ],
+  "eligibility": {
+    "cgpa": "6.0 (60% aggregate)",
+    "backlogsAllowed": false,
+    "branches": ["CSE", "IT", "ECE", "EEE", "MECH"],
+    "gap": "No active backlogs during selection"
+  },
+  "salaryPackage": {
+    "turbo": { "ctc": "6.5 LPA", "role": "Project Engineer - Turbo" },
+    "elite": { "ctc": "3.5 LPA", "role": "Project Engineer" }
+  },
+  "mostAskedTopics": {
+    "aptitude": ["Time and Distance", "Averages", "Ratios", "Logical Puzzles", "Coding-Decoding", "Verbal Ability"],
+    "coding": ["Basic Programs", "String Operations", "Array Problems", "Number Systems", "Pattern Programs"],
+    "technical": ["C Programming basics", "SQL Queries", "OOPS Concepts", "OS basics", "Networking fundamentals"]
+  },
+  "commonHRQuestions": [
+    "Tell me about yourself",
+    "Why Wipro?",
+    "What are Wipro's core values?",
+    "Are you flexible with roles and locations?",
+    "What motivates you?",
+    "Tell me about your achievements"
+  ],
+  "interviewExperiences": [
+    {
+      "title": "Wipro Elite Interview 2024",
+      "content": "NLTH exam was fairly standard. Essay topic was about technology in education. Coding had one easy problem. Technical interview focused on C programming and SQL. HR was brief and friendly.",
+      "result": "Selected",
+      "year": 2024
+    }
+  ],
+  "preparationTips": [
+    "Practice essay writing on current affairs topics",
+    "Focus on basic C/Java programming",
+    "Learn Wipro's PRID values",
+    "Practice SQL queries thoroughly",
+    "Know about Wipro founder Azim Premji",
+    "Current CEO: Thierry Delaporte"
+  ]
+}
